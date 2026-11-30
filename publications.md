@@ -37,6 +37,29 @@ permalink: /publications/
         font-size: 14px;
         font-weight: bold;
         border-radius: 3px;
+      ">TECS</span>
+    </div>
+    <div style="flex: 1; padding-left: 20px;">
+        <h3 style="margin: 0;font-style: normal;font-weight: 600;">Spiking Conversion of Deep Unfolded Transformers: Balancing Power, Latency, and Energy on GPU Platforms</h3>
+        <p style="margin: 5px 0;">DOI: <a href="https://dl.acm.org/journal/tecs" >TBD</a></p>
+        <p style="margin: 5px 0;"><i> ACM Transactions on Embedded Computing Systems, just accepted</i></p>
+    </div>
+</div>
+
+<div style="padding: 15px; margin-bottom: 20px; display: flex;">
+  <div style="flex: 0 0 80px;">
+    <span
+      style="
+        display: inline-block;
+        width: 80px;              
+        box-sizing: border-box;    
+        text-align: center;
+        background-color: #009;
+        color: #fff;
+        padding: 3px 8px;
+        font-size: 14px;
+        font-weight: bold;
+        border-radius: 3px;
       ">NEUCOM</span>
     </div>
     <div style="flex: 1; padding-left: 20px;">
