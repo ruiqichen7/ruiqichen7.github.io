@@ -32,7 +32,7 @@ permalink: /activities/
   - Asia Pacific Conference on Circuits and Systems (APCCAS) [[2024](https://www.apccas2024.org/)]
   - Biomedical Circuits and Systems Conference (BioCAS) [[2024](https://2024.ieee-biocas.org/), [2025](https://2025.ieee-iscas.org/), [2026](https://2026.ieee-biocas.org/2026/)]
   - International Conference on Field-Programmable Logic and Applications (FPL) [[2026](https://2026.fpl.org/)]
-  - International Symposium on Circuits and Systems (ISCAS) [[2024](https://2024.ieee-iscas.org/), [2025](https://2025.ieee-iscas.org/), [2026](https://2026.ieee-iscas.org/)]
+  - International Symposium on Circuits and Systems (ISCAS) [[2024](https://2024.ieee-iscas.org/), [2025](https://2025.ieee-iscas.org/), [2026](https://2026.ieee-iscas.org/), [2027](https://2027.ieee-iscas.org/)]
 </div></div>
 
 ## 🎓 Teaching
@@ -40,6 +40,13 @@ permalink: /activities/
 <div class="paper-box activity-card"><div class="paper-box-text" markdown="1">
 
 <ul class="teaching-list">
+  <li class="teaching-course">
+    <div class="teaching-course-header">
+      <h3>Multiprocessors and Reconfigurable Architectures <span class="teaching-code">(004952)</span></h3>
+      <span class="teaching-year">Fall 2026</span>
+    </div>
+    <p class="teaching-meta">Teaching Assistant <span aria-hidden="true">&middot;</span> Vrije Universiteit Brussel (VUB)</p>
+  </li>
   <li class="teaching-course">
     <div class="teaching-course-header">
       <h3>Design Methodology for FPGAs <span class="teaching-code">(E031251)</span></h3>
@@ -68,8 +75,8 @@ permalink: /activities/
       <span class="event-role">PhD Forum Presentation</span>
     </div>
     <ul class="event-topics" aria-label="Presentation topics">
-      <li class="event-paper"><a href='{{ "/publications/" | relative_url }}#high-accuracy-fp8'>High-Accuracy FPGA-Based FP8 Approximate Multiplier</a></li>
-      <li class="event-paper"><a href='{{ "/publications/" | relative_url }}#auto-sa'>From LUT-Based Multipliers to Systolic Arrays: An Automated FPGA Implementation Flow (Auto-SA)</a></li>
+      <li class="event-paper"><a href='https://ieeexplore.ieee.org/document/11754216'>High-Accuracy FPGA-Based FP8 Approximate Multiplier</a></li>
+      <li class="event-paper"><a href='https://ieeexplore.ieee.org/document/11754234'>From LUT-Based Multipliers to Systolic Arrays: An Automated FPGA Implementation Flow (RWSA)</a></li>
     </ul>
   </li>
   <li class="event-entry">
