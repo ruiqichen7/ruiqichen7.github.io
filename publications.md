@@ -42,7 +42,7 @@ permalink: /publications/
       ">VLSI J.</span>
     </div>
     <div style="flex: 1; padding-left: 20px;">
-        <h3 style="margin: 0;font-style: normal;font-weight: 600;">BenDan: Benchmarking DPU Performance on FPGAs</h3>
+        <h3 style="margin: 0;font-style: normal;font-weight: 600;">RWSA: An automated FPGA implementation flow from LUT-based multipliers to systolic arrays</h3>
         <p style="margin: 5px 0;">DOI: <a href="https://www.sciencedirect.com/science/article/pii/S0167926026003457" >10.1016/j.vlsi.2026.102990</a></p>
         <p style="margin: 5px 0;"><i> Integration-The VLSI Journal, eraly access.</i></p>
     </div>
